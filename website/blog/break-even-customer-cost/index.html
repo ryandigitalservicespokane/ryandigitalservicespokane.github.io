@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How much can you afford to pay for a customer? A break-even guide | Haki Digital</title><meta name="description" content="Find the most you can pay per customer, lead or click and still make money. A plain break-even guide with worked examples, a worksheet and common mistakes.">
+<meta property="og:type" content="article"><meta property="og:title" content="How much can you afford to pay for a customer? A break-even guide | Haki Digital"><meta property="og:description" content="Find the most you can pay per customer, lead or click and still make money. A plain break-even guide with worked examples, a worksheet and common mistakes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet"><style>:root{--paper:#FBF8F1;--mist:#FFFFFF;--ink:#19211F;--muted:#232826;--cobalt:#A8422D;--cobalt-deep:#8F3524;--sun:#E8B858;--line:#DDD5C3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}@media(max-width:600px){.wrap{padding:0 16px}}
+header{position:sticky;top:0;z-index:20;background:rgba(251,248,241,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{font-weight:800;font-size:20px;text-decoration:none;letter-spacing:-.01em;line-height:1.2}.brand small{display:block;font-weight:500;font-size:13px;color:var(--muted)}
+nav{display:flex;gap:26px;align-items:center}nav a{text-decoration:none;font-weight:500;font-size:16px;color:var(--muted)}nav a:hover,nav a[aria-current]{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--cobalt);color:#fff;text-decoration:none;font-weight:600;font-size:16px;padding:12px 20px;border-radius:999px;border:2px solid var(--cobalt);line-height:1.2}
+.btn:hover{background:var(--cobalt-deep);border-color:var(--cobalt-deep)}
+@media(max-width:820px){nav a:not(.btn){display:none}}@media(max-width:480px){.brand small{display:none}nav .btn{padding:10px 16px;font-size:15px}}
+.hero{padding:64px 0 32px}.eyebrow{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--cobalt)}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.06;letter-spacing:-.03em;margin:10px 0 16px;font-weight:800}
+.lede{font-size:20px;color:var(--muted);max-width:38em;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:32px 0 88px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;padding:24px;text-decoration:none;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--ink);transform:translateY(-2px)}
+.card .tag{font-size:13px;font-weight:700;color:var(--cobalt);text-transform:uppercase;letter-spacing:.05em}
+.card h2{font-size:23px;line-height:1.2;letter-spacing:-.015em;margin:8px 0 10px}.card p{color:var(--muted);font-size:16px;margin:0 0 16px;flex:1}.card .meta{font-size:14px;color:var(--muted)}
+@media(max-width:900px){.cards{grid-template-columns:1fr 1fr}}@media(max-width:600px){.cards{grid-template-columns:1fr}}
+article{max-width:720px;margin:0 auto;padding:56px 0 40px}
+.crumb{font-size:15px;color:var(--muted)}.crumb a{color:var(--muted)}
+article .meta{color:var(--muted);font-size:15px;margin-bottom:32px}
+article h2{font-size:28px;line-height:1.2;letter-spacing:-.02em;margin:44px 0 12px}article h3{font-size:21px;margin:28px 0 8px}
+article p,article li{color:#19211F}article li{margin:6px 0}article a{color:var(--cobalt);text-underline-offset:3px}
+.cta{background:var(--ink);color:#fff;border-radius:16px;padding:32px;margin:48px 0 24px}
+.cta h2{color:#fff;margin:0 0 8px;font-size:26px}.cta p{color:#CFCBBF;margin:0 0 20px}
+.author{display:flex;gap:16px;align-items:center;border-top:1px solid var(--line);padding-top:24px;margin-top:32px;font-size:16px;color:var(--muted)}
+.author img{width:56px;height:56px;border-radius:50%;object-fit:cover}.author b{color:var(--ink)}
+.more{background:var(--mist);padding:56px 0}.more h2{margin:0 0 20px;font-size:28px;letter-spacing:-.02em}.more .cards{padding:0}
+footer{padding:28px 0;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}footer a{margin-right:16px}body{font-family:"DM Sans",system-ui,sans-serif}
+h1,h2,h3,.brand,.proof b,.price b,.calc .big,.pcard b,.card h2,.steps div::before{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+.brand{display:flex;align-items:center;gap:12px;line-height:1.1}.brand svg{width:64px;height:auto;flex:none;display:block}.brand small{margin-top:2px}.brand span{display:block}
+.bot,.s-alert .bt{background:var(--ink)!important}
+#contact{background:var(--ink)}
+
+/* ===== design pass (matches homepage) ===== */
+:root{--line2:#968B74}
+.eyebrow,.card .tag{color:var(--ink)}
+.eyebrow{font-size:14px}
+.lede{font-size:20px}
+/* cards: soft white cards, rust only on the link */
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{border-color:var(--line);transform:translateY(-4px);box-shadow:0 22px 44px -26px rgba(25,33,31,.45)}
+.card .tag{font-size:14px}
+.card h2{font-size:22px;line-height:1.22}
+.card .meta{font-size:14px;order:5}
+.card::after{content:"Read the guide \2192";order:6;margin-top:14px;font-weight:600;font-size:16px;color:var(--cobalt)}
+.card:hover::after{text-decoration:underline;text-underline-offset:3px}
+/* index: newest post as a dark feature card */
+.wrap.cards{padding:8px 24px 72px}
+.wrap.cards>.card:first-child{grid-column:1/-1;background:var(--ink);border-color:var(--ink);color:#F8F4EA;padding:48px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:56px;align-content:start}
+.wrap.cards>.card:first-child .tag{grid-column:1/-1;color:var(--sun)}
+.wrap.cards>.card:first-child h2{grid-column:1;font-size:clamp(28px,3.4vw,40px);line-height:1.08;letter-spacing:-.025em;margin:12px 0 0;color:#fff}
+.wrap.cards>.card:first-child p{grid-column:2;grid-row:2/4;align-self:end;color:#CFCBBF;font-size:18px;margin:0}
+.wrap.cards>.card:first-child .meta{grid-column:1;color:#A8A99E;margin-top:20px}
+.wrap.cards>.card:first-child::after{grid-column:1;color:var(--sun);content:"Read the latest guide \2192"}
+.wrap.cards>.card:first-child::before{content:"";position:absolute;right:40px;top:40px;width:72px;height:29px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%224%2010%20112%2045%22%3E%3Cdefs%3E%3CclipPath%20id%3D%22c%22%3E%3Cpath%20d%3D%22M26%2043V36C26%2020%2041%2010%2060%2010S94%2020%2094%2036V43Z%22/%3E%3C/clipPath%3E%3C/defs%3E%3Cpath%20d%3D%22M26%2043V36C26%2020%2041%2010%2060%2010S94%2020%2094%2036V43Z%22%20fill%3D%22%23E8B858%22/%3E%3Cg%20clip-path%3D%22url%28%23c%29%22%20stroke%3D%22%23C9952F%22%20stroke-width%3D%222.5%22%3E%3Cpath%20d%3D%22M20%2024h80M20%2031h80%22/%3E%3C/g%3E%3Crect%20x%3D%2226%22%20y%3D%2236%22%20width%3D%2268%22%20height%3D%227%22%20fill%3D%22%2319211F%22/%3E%3Crect%20x%3D%224%22%20y%3D%2246%22%20width%3D%22112%22%20height%3D%229%22%20rx%3D%224.5%22%20fill%3D%22%23C9952F%22/%3E%3C/svg%3E") no-repeat center/contain;opacity:.95}
+.wrap.cards>.card:first-child{position:relative}
+@media(max-width:820px){.wrap.cards>.card:first-child{display:flex;padding:32px}.wrap.cards>.card:first-child p{margin-top:14px}.wrap.cards>.card:first-child::before{right:24px;top:28px;width:56px;height:23px}}
+@media(max-width:600px){.wrap.cards{padding:8px 16px 56px}}
+/* index closing CTA */
+.blog-cta{background:var(--ink);color:#F8F4EA;padding:72px 0}
+.blog-cta .in{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
+.blog-cta h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;letter-spacing:-.025em;margin:0 0 8px;color:#fff}
+.blog-cta p{margin:0;color:#CFCBBF;max-width:34em}
+/* articles */
+article{padding:56px 0 48px}
+.crumb{font-size:16px}.crumb a{color:var(--cobalt);text-underline-offset:3px}
+article h1{font-size:clamp(34px,4.6vw,52px)}
+article h2{font-size:28px}article h3{font-size:22px}
+article .meta{font-size:16px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+article p,article li{font-size:18px}
+.cta{border-radius:20px;padding:40px}.cta h2{font-size:28px}
+.author{font-size:16px}
+/* "more" section: same background, straw-hat divider */
+.more{background:var(--paper);position:relative;padding:72px 0}
+.more::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--line)}
+.more::after{content:"";position:absolute;left:50%;top:-22px;width:56px;height:23px;transform:translateX(-50%);background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%224%2010%20112%2045%22%3E%3Cdefs%3E%3CclipPath%20id%3D%22c%22%3E%3Cpath%20d%3D%22M26%2043V36C26%2020%2041%2010%2060%2010S94%2020%2094%2036V43Z%22/%3E%3C/clipPath%3E%3C/defs%3E%3Cpath%20d%3D%22M26%2043V36C26%2020%2041%2010%2060%2010S94%2020%2094%2036V43Z%22%20fill%3D%22%23E8B858%22/%3E%3Cg%20clip-path%3D%22url%28%23c%29%22%20stroke%3D%22%23C9952F%22%20stroke-width%3D%222.5%22%3E%3Cpath%20d%3D%22M20%2024h80M20%2031h80%22/%3E%3C/g%3E%3Crect%20x%3D%2226%22%20y%3D%2236%22%20width%3D%2268%22%20height%3D%227%22%20fill%3D%22%2319211F%22/%3E%3Crect%20x%3D%224%22%20y%3D%2246%22%20width%3D%22112%22%20height%3D%229%22%20rx%3D%224.5%22%20fill%3D%22%23C9952F%22/%3E%3C/svg%3E") no-repeat center bottom/56px auto}
+footer{font-size:14px}
+.wrap.cards,.more .cards{grid-template-columns:repeat(2,1fr)}@media(max-width:700px){.wrap.cards,.more .cards{grid-template-columns:1fr}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How much can you afford to pay for a customer? A break-even guide", "description": "Find the most you can pay per customer, lead or click and still make money. A plain break-even guide with worked examples, a worksheet and common mistakes.", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Person", "name": "Ryan Smith"}, "publisher": {"@type": "Organization", "name": "Haki Digital"}}</script><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%2319211F%22%2F%3E%3Cpath%20d%3D%22M17%2037V33C17%2022%2024%2016%2032%2016S47%2022%2047%2033V37Z%22%20fill%3D%22%23E8B858%22%2F%3E%3Crect%20x%3D%2217%22%20y%3D%2233%22%20width%3D%2230%22%20height%3D%224%22%20fill%3D%22%23F8F4EA%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%2240%22%20width%3D%2248%22%20height%3D%226%22%20rx%3D%223%22%20fill%3D%22%23E8B858%22%2F%3E%3C%2Fsvg%3E">
+</head><body>
+<header><div class="wrap bar"><a class="brand" href="../../" aria-label="Haki Digital home"><svg viewBox="4 10 112 45" aria-hidden="true"><defs><clipPath id="hkhd"><path d="M26 43V36C26 20 41 10 60 10S94 20 94 36V43Z"/></clipPath></defs><path d="M26 43V36C26 20 41 10 60 10S94 20 94 36V43Z" fill="#E8B858"/><g clip-path="url(#hkhd)" stroke="#C9952F" stroke-width="2.5"><path d="M20 24h80M20 31h80"/></g><rect x="26" y="36" width="68" height="7" fill="#19211F"/><rect x="4" y="46" width="112" height="9" rx="4.5" fill="#C9952F"/></svg><span>Haki Digital<small>Marketing &amp; Automation</small></span></a>
+<nav aria-label="Main"><a href="../../#work">Work</a><a href="../../#services">Services</a><a href="../../#automation">Automation</a><a href="../../#about">About</a><a href="../../blog/" aria-current="page">Blog</a><a class="btn" href="../../#contact">Get in touch</a></nav></div></header><main><div class="wrap"><article>
+<div class="crumb"><a href="../">The Playbook</a> · Paid ads</div>
+<h1>How much can you afford to pay for a customer? A break-even guide</h1>
+<div class="meta">By Ryan Smith · December 10, 2026 · 12 min read</div>
+<p>Most small business owners I talk to know what they spent on ads last month. Very few know what they could have spent per customer and still made money. That second number is the one that tells you whether your ads are working, whether to raise the budget, and when to pull the plug.</p>
+<p>This guide walks you through finding it. You need about an hour, a recent month of sales, and a calculator. By the end you'll have three numbers written down: the most you can pay for a customer, the most you can pay for a click, and the return your ads need to show before they make you any money.</p>
+
+<h2>Why the ad platform can't answer this for you</h2>
+<p>Facebook, Instagram and Google will happily tell you your cost per click, your cost per result and your "return on ad spend." Those numbers are useful for steering. They tell you which ad is getting attention and which one is falling flat.</p>
+<p>But none of them know what you pay for your products, what your staff costs per job, or how much the card processor takes. So a platform can report a "4x return" on a campaign that is quietly losing you money, or a "1.5x return" on one that's doing fine.</p>
+<p>I think of it as two scoreboards. The platform scoreboard steers: clicks, cost per result, reported revenue. The business scoreboard decides: what landed in your bank account after costs. Break-even math connects the two, so you can look at a platform number and know right away if it's good or bad for your business.</p>
+
+<h2>Step 1: Find what you actually keep from one sale</h2>
+<p>Everything starts with your margin per order. Not revenue. Not profit after rent. Just the money left from one sale after the costs that come with that sale.</p>
+<p>Take your average sale and subtract every cost that only happens because that sale happened:</p>
+<ul>
+<li><strong>Product or materials cost.</strong> What you paid for the item, or the supplies used on the job.</li>
+<li><strong>Labor that scales with the job.</strong> For service businesses, what you pay the person who does the work (hourly pay for that job, or the commission).</li>
+<li><strong>Shipping and packaging,</strong> if you ship, or travel costs if you go to the customer.</li>
+<li><strong>Payment processing fees.</strong> For example, Stripe's standard rate is <a href="https://stripe.com/pricing">2.9% + 30¢ per successful domestic card transaction</a>, and Square's free plan charges <a href="https://squareup.com/help/us/article/5068-what-are-square-s-fees">2.6% + 15¢ for in-person card payments and 3.3% + 30¢ online</a>. Check your own statement for your real rate.</li>
+<li><strong>Discounts and refunds,</strong> averaged across orders. If 5% of orders get refunded, that cost belongs here.</li>
+</ul>
+<p>Leave out rent, insurance, your software subscriptions and your own salary. Those don't change when you get one more customer. Shopify's guide to break-even ROAS draws the same line: <a href="https://www.shopify.com/blog/break-even-roas-calculator">include variable costs like product cost, shipping, payment fees and pick-and-pack, and typically exclude fixed costs like rent or staff salaries</a>.</p>
+<p>What's left is your <strong>margin per order</strong>. Write it down. It's the most important number in this guide.</p>
+
+<h3>Worked example A: an online candle shop</h3>
+<p><em>This is an example with made-up numbers. Swap in your own.</em></p>
+<table>
+<thead><tr><th>Line</th><th>Amount</th></tr></thead>
+<tbody>
+<tr><td>Average order</td><td>$40.00</td></tr>
+<tr><td>Product cost (wax, jar, wick, label)</td><td>-$12.00</td></tr>
+<tr><td>Shipping and packaging</td><td>-$7.00</td></tr>
+<tr><td>Card fee at 2.9% + 30¢</td><td>-$1.46</td></tr>
+<tr><td><strong>Margin per order</strong></td><td><strong>$19.54</strong></td></tr>
+</tbody>
+</table>
+
+<h3>Worked example B: a house cleaning service</h3>
+<p><em>Also an example with made-up numbers.</em></p>
+<table>
+<thead><tr><th>Line</th><th>Amount</th></tr></thead>
+<tbody>
+<tr><td>Average first cleaning</td><td>$180.00</td></tr>
+<tr><td>Cleaner pay for the job</td><td>-$90.00</td></tr>
+<tr><td>Supplies</td><td>-$10.00</td></tr>
+<tr><td>Travel</td><td>-$10.00</td></tr>
+<tr><td>Card fee at 2.6% + 15¢ (in person)</td><td>-$4.83</td></tr>
+<tr><td><strong>Margin per job</strong></td><td><strong>$65.17</strong></td></tr>
+</tbody>
+</table>
+
+<h2>Step 2: Your break-even cost per customer</h2>
+<p>Here's the simple part. If you keep $19.54 from an order, you can spend up to $19.54 in ads to get that order and break even. Spend $15 and you made $4.54. Spend $25 and you paid $5.46 for the privilege of shipping a candle.</p>
+<p>So your <strong>break-even cost per acquisition (CPA) = your margin per order.</strong></p>
+<p>For the candle shop, that's $19.54 per order. For the cleaning service, $65.17 per new customer, if you only count the first job. (We'll get to repeat customers in Step 5.)</p>
+<p>That number is a ceiling, not a goal. At break-even you did all that work for zero. We'll set a real target in Step 4.</p>
+
+<h3>If you sell by quote or inquiry</h3>
+<p>Contractors, cleaners, photographers, event venues and most service businesses don't get a sale from an ad. They get an inquiry, then some of those inquiries turn into jobs. So you need one more step.</p>
+<p><strong>Break-even cost per lead = break-even cost per customer × your close rate.</strong></p>
+<p>Your close rate is how many inquiries become paying customers. Look at the last 20 to 50 inquiries and count. If the cleaning service books 1 in 4 people who ask for a quote, its close rate is 25%:</p>
+<p>$65.17 × 0.25 = <strong>$16.29 per lead.</strong></p>
+<p>That's the most it can pay Facebook or Google for each quote request and still break even on the first job. This is also why fast replies matter so much: answering faster usually raises your close rate, and a higher close rate raises what every lead is worth. I wrote about that in <a href="../answer-inquiries-faster/">why slow replies cost you jobs</a>.</p>
+
+<h2>Step 3: Your break-even cost per click and break-even ROAS</h2>
+<p>Now turn that into the numbers the ad platforms show you.</p>
+
+<h3>Break-even cost per click</h3>
+<p>Your conversion rate is the share of clicks that turn into a sale or a lead. Google defines it as <a href="https://support.google.com/google-ads/answer/2684489">conversions divided by ad interactions over the same period</a>, so 50 sales from 1,000 clicks is 5%.</p>
+<p><strong>Break-even cost per click = break-even CPA × conversion rate.</strong></p>
+<ul>
+<li>Candle shop: $19.54 × 2% = <strong>$0.39 per click.</strong> If clicks cost more than that, the shop loses money unless it raises the order value or the conversion rate.</li>
+<li>Cleaning service: $16.29 per lead × 10% of clicks becoming quote requests = <strong>$1.63 per click.</strong></li>
+</ul>
+<p>This one number tells you a lot before you spend a dollar. If the keywords you'd want on Google cost $4 a click and your break-even is $1.63, you know you need a better landing page, a higher-value service or a different channel before you start.</p>
+<p>Don't know your conversion rate yet? Use your website's numbers if you have them (visitors versus orders or form fills in your analytics). If you have nothing, run a small test budget for a few weeks, then come back and redo the math with real numbers.</p>
+
+<h3>Break-even ROAS (for shops that sell online)</h3>
+<p>ROAS is revenue divided by ad spend. If your margin is a percentage of the sale, then:</p>
+<p><strong>Break-even ROAS = 1 ÷ margin %.</strong></p>
+<p>The candle shop keeps $19.54 of a $40 order, a 48.9% margin. 1 ÷ 0.489 = <strong>2.05</strong>. Any campaign reporting less than about 2.05 in real, verified sales is losing money on first orders. A "2x return" sounds great until you do this math.</p>
+<p>ROAS is less useful for service businesses, because the ad platform usually only sees the lead, not the job you closed two weeks later. Stick with cost per lead and cost per customer there.</p>
+
+<h2>Step 4: Set a target that leaves you a profit</h2>
+<p>Break-even keeps the lights on. You want room left over. The easy way: decide how much of your margin you're willing to give to advertising, and keep the rest.</p>
+<p>Say the candle shop wants to keep at least 30% of its margin as profit. Then:</p>
+<ul>
+<li>Target CPA = $19.54 × 0.70 = <strong>$13.68 per order</strong></li>
+<li>Target ROAS = $40 ÷ $13.68 = <strong>2.92</strong></li>
+<li>Target cost per click = $13.68 × 2% = <strong>$0.27</strong></li>
+</ul>
+<p>These targets are what you type into the ad platforms if you use their cost-based bidding. On Google, Target CPA bidding is described as <a href="https://support.google.com/google-ads/answer/6268632">the average amount you'd like to pay for a conversion</a>. Google notes that some conversions will cost more than your target and some less, and that it tries to keep the average near it. On Meta, the cost cap strategy <a href="https://developers.facebook.com/docs/marketing-api/bidding/overview/bid-strategy">aims for the cost per action you set, but says adherence is not guaranteed</a>. In both cases, set the target below your break-even, never at it, because the average will drift.</p>
+
+<h2>Step 5: Repeat customers (count them carefully)</h2>
+<p>A first order is rarely the whole story. A cleaning customer might book every two weeks. A coffee shop regular might come back 30 times a year. If you only count the first sale, you'll under-spend on customers who are actually very valuable.</p>
+<p>But this is where people fool themselves. They guess a "lifetime value" of $2,000, then justify any ad cost. Here's the safer way:</p>
+<ol>
+<li><strong>Use your own records, not a guess.</strong> Pull customers who started 12 months ago and count how often they came back in their first year.</li>
+<li><strong>Use margin, not revenue,</strong> for every repeat purchase.</li>
+<li><strong>Use a short window.</strong> 6 or 12 months is plenty. You need the money back while you can still use it.</li>
+<li><strong>Keep a safety margin.</strong> My advice: spend no more than the first-order margin on ads to new people at first, and only stretch toward the 12-month number once your own sales prove it out.</li>
+</ol>
+<p><em>Example:</em> if the cleaning service's records show new customers book an average of 5 cleanings in their first year, 12-month margin is $65.17 × 5 = $325.85. That means a customer who costs $100 to acquire is a good deal, even though it loses money on the first job. A cleaning business that only looks at the first visit would turn those ads off too early.</p>
+<p>The repeat business only shows up if you stay in touch. A welcome email, a review request and a win-back email do a lot of that work for you; I covered all three in <a href="../first-three-automated-emails/">the 3 automated emails every local business should set up first</a>.</p>
+
+<h2>Where to find each number</h2>
+<table>
+<thead><tr><th>Number</th><th>Where it lives</th><th>How often to update</th></tr></thead>
+<tbody>
+<tr><td>Average order or job value</td><td>Your POS, Shopify, Square or invoicing tool (total sales ÷ number of orders, last 3 months)</td><td>Every quarter</td></tr>
+<tr><td>Product or materials cost</td><td>Supplier invoices, or the cost field in your store</td><td>When prices change</td></tr>
+<tr><td>Labor per job</td><td>Payroll, or hours per job × hourly pay</td><td>When pay changes</td></tr>
+<tr><td>Payment fees</td><td>Your processor's monthly statement</td><td>Once a year</td></tr>
+<tr><td>Close rate</td><td>Your inquiry inbox or CRM (jobs booked ÷ inquiries)</td><td>Every month</td></tr>
+<tr><td>Conversion rate</td><td>Your website analytics, or the ad platform after a test</td><td>Every month while ads run</td></tr>
+</tbody>
+</table>
+
+<h2>A fill-in worksheet you can copy</h2>
+<p>Copy this into a note or spreadsheet and fill in the blanks:</p>
+<ol>
+<li>Average sale: $____</li>
+<li>Minus product or materials: $____</li>
+<li>Minus labor per job: $____</li>
+<li>Minus shipping, packaging or travel: $____</li>
+<li>Minus payment fees: $____</li>
+<li>Minus average discounts and refunds: $____</li>
+<li><strong>Margin per order (line 1 minus lines 2 to 6): $____</strong> = break-even cost per customer</li>
+<li>Close rate (if you sell by quote): ____% → break-even cost per lead = line 7 × close rate</li>
+<li>Conversion rate from click to sale or lead: ____% → break-even cost per click = line 7 (or 8) × conversion rate</li>
+<li>Margin %: line 7 ÷ line 1 = ____% → break-even ROAS = 1 ÷ margin %</li>
+<li>Share of margin you want to keep: ____% → target CPA = line 7 × (1 minus that share)</li>
+</ol>
+
+<h2>Common mistakes and how to avoid them</h2>
+<h3>Using revenue instead of margin</h3>
+<p>"The ad cost $30 and the order was $40, so I made $10." No. If the order cost you $20 to fulfill, you lost $10. Always compare ad cost to margin.</p>
+<h3>Believing the platform's revenue number</h3>
+<p>Facebook and Google each take credit for sales they touched, and they often both claim the same sale. Before you trust a reported ROAS, compare it with what actually came in through your store or your books that week. For the national e-commerce brand I run Meta ads for, we judge Meta on incremental revenue (the sales the ads actually caused), not on what the platform reports. Measured that way, Meta added $591,194 in revenue in 2025 that would not have happened without the ads.</p>
+<h3>Forgetting the small costs</h3>
+<p>Card fees, free-shipping promos, discount codes and refunds are each small. Together they can take several dollars off every order, which on a $40 sale is the difference between profit and loss.</p>
+<h3>Judging too fast</h3>
+<p>Three days and four sales is not enough to know your cost per customer. Google's own guidance for evaluating Target CPA is to <a href="https://support.google.com/google-ads/answer/6268632">look at the last 30 days with at least 30 conversions</a>. Small businesses often won't hit 30 that fast, so look at a month at a time and expect some noise.</p>
+<h3>Inventing a lifetime value</h3>
+<p>If you can't point to the records that prove customers come back, use first-order margin. You can always loosen the target later.</p>
+<h3>Setting the bidding target at break-even</h3>
+<p>Automated bidding aims for an average, so plenty of days will run above it. Put your target at break-even and you'll lose money on a regular basis. Leave room.</p>
+
+<h2>Doing it yourself versus getting help</h2>
+<p>Honestly, the math itself is a do-it-yourself job. Plan on an hour or two the first time, mostly spent digging up costs and counting last month's inquiries. After that, ten minutes a month to update it.</p>
+<p>Where help pays off is what comes after: setting up tracking so the ad platforms see real sales and leads, checking platform numbers against your actual sales, and deciding what to change when a campaign sits above break-even. If you'd like a second set of eyes on your numbers or your current ads, that's exactly what my free review covers.</p>
+
+<h2>FAQ</h2>
+<h3>What is a good cost per acquisition for a small business?</h3>
+<p>There's no universal good number. A good CPA is one below your margin per customer, with room left for profit. A $60 CPA is great for a business that keeps $200 per job and terrible for one that keeps $20 per order.</p>
+<h3>How do I calculate break-even ROAS?</h3>
+<p>Divide 1 by your margin percentage. If you keep 40% of each sale after product, shipping and fees, your break-even ROAS is 1 ÷ 0.40 = 2.5. Anything below that, measured in real sales, loses money on the first order.</p>
+<h3>Should I include rent and salaries in the calculation?</h3>
+<p>Not in break-even CPA. Those costs stay the same whether you get one more customer or not. They matter for your overall profit, so look at total marketing spend against total sales each month too.</p>
+<h3>What if my cost per customer is above break-even?</h3>
+<p>Don't panic over one bad week. If it stays above for a month, check three things in order: your conversion rate (is the page or the offer the problem?), your close rate (are leads being answered fast?), and your cost per click (is the targeting or the ad off?). Fixing any one of them moves the whole equation.</p>
+<h3>How do I find my conversion rate if I've never run ads?</h3>
+<p>Start with your website analytics: orders or form fills divided by visitors. If you don't have analytics set up, run a small test budget for two to four weeks, then use the real numbers. Redo your break-even math as soon as you have them.</p>
+
+<h2>The short version</h2>
+<ul>
+<li>Work out your margin per order: sale price minus product, labor, shipping and payment fees.</li>
+<li>That margin is your break-even cost per customer.</li>
+<li>Multiply by your close rate to get break-even cost per lead (service businesses).</li>
+<li>Multiply by your conversion rate to get break-even cost per click.</li>
+<li>Break-even ROAS = 1 ÷ margin % (online shops).</li>
+<li>Set your real target 20% to 30% below break-even.</li>
+<li>Count repeat customers only from your own records, over 6 to 12 months.</li>
+<li>Check platform numbers against your actual sales before trusting them.</li>
+<li>Update the numbers every quarter, and your close and conversion rates monthly.</li>
+</ul>
+<p>Want the deeper version? This guide builds on my book, <a href="https://a.co/d/0dD8xDcl">The Performance Marketing Handbook</a> (written under my pen name, Ryan Christoph).</p>
+<div class="cta"><h2>Want a second set of eyes on your numbers?</h2><p>Send me your website or ad account and I'll reply with three specific things I'd fix first, including whether your costs per customer leave you room to grow. Free, no strings attached.</p><a class="btn" href="../../#contact">Get a free review</a></div>
+<div class="author"><img src="https://smithryanportfolio.wordpress.com/wp-content/uploads/2024/09/headshotslowres-1.jpg?w=160" alt="Ryan Smith" loading="lazy"><div><b>Ryan Smith</b> runs Haki Digital, an independent marketing and automation studio. He also runs ads, email and reporting for a national e-commerce brand, so the systems he builds for small businesses are ones he uses every week.</div></div>
+</article></div>
+<section class="more"><div class="wrap"><h2>More from the Playbook</h2><div class="cards"><a class="card" href="../what-to-automate-first/"><span class="tag">Automation</span><h2>What to automate first in a small business (and what to leave alone)</h2><p>A practical way to find the busywork worth automating in a small business, with real examples, a simple scoring test and the tasks you should keep doing by hand.</p><span class="meta">November 11, 2026 · 6 min read</span></a><a class="card" href="../answer-inquiries-faster/"><span class="tag">Leads & inquiries</span><h2>Why slow replies cost you jobs, and how to answer every inquiry in minutes</h2><p>Research on online leads shows most businesses take far too long to respond. Here&#x27;s why speed matters and a simple system to make sure every inquiry gets a fast, useful reply.</p><span class="meta">November 11, 2026 · 6 min read</span></a></div></div></section></main><footer><div class="wrap"><a href="../../">Home</a><a href="../../#services">Services</a><a href="../../#automation">Automation</a><a href="../../blog/">Blog</a><a href="../../#contact">Contact</a><a href="https://www.facebook.com/profile.php?id=61596415272432" target="_blank" rel="noopener">Facebook</a><br>© 2026 Haki Digital · Founded by Ryan Smith · Spokane, WA</div></footer>
+</body></html>
